@@ -6,7 +6,7 @@
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
-After a few days of development and testing, I am thrilled to announce that the unofficial packaging work of gallery-dl has finally reached the end.
+After a few days of development and testing, I am thrilled to announce that the unofficial packaging work of gallery-dl has finally reached its end.
 
 <https://snapcraft.io/gallery-dl>
 
