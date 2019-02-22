@@ -14,7 +14,7 @@ gallery-dl is a command-line program to download image-galleries and -collection
 
 The main motivation of snapping `gallery-dl` is that I want to use it, but it is currently not available in the Debian software archive and requires installing from PyPI which may contaminate the python environment in my system.  This snap supports most (if not all) features of gallery-dl including but not limited to the automatic conversion of Pixiv Ugoira clips to WebM and OAuth authentication to supporting sites.
 
-[We are now get in touch with the upstream to transfer the snap into their control](https://github.com/mikf/gallery-dl/issues/169), stay tuned for more updates!
+We are now getting in touch with the upstream to transfer the snap into their control, [stay tuned for more updates](https://github.com/mikf/gallery-dl/issues/169)!
 
 ### How to Install ###
 ([Don't have snapd installed?](https://snapcraft.io/docs/core/install))
@@ -57,29 +57,37 @@ or create a new topic under the `snap` category in the Snapcraft Forums
 
 gallery-dl是一個由 Mike Fährmann 等人所開發的一個可自數個圖片託管網站中下載圖片藝廊或集合的命令列界面程式，它能夠自包含但不限於 Imgur、Pixiv等等非常大範圍的[支援網站](https://github.com/mikf/gallery-dl/blob/master/docs/supportedsites.rst)進行圖片下載。
 
-打包 gallery-dl 的主要動機是我要用到這個軟體，但是它目前並沒有在 Debian 軟體庫中提供，而自 PyPI 安裝有可能會弄髒我的系統的 Python 環境。[Additional information about the snap]。
+打包 gallery-dl 的主要動機是我要用到這個軟體，但是它目前並沒有在 Debian 軟體庫中提供，而自 PyPI 安裝有可能會弄髒我的系統的 Python 環境。這個 Snap 軟體包支援大多數（如果不是全部的話）gallery-dl的功能包含但不限於 Pixiv Ugoira 動圖的 WebM 自動轉換以及相容網站的 OAuth 身份驗證。
 
-我們目前正在讓這份成果貢獻至[Project]上游，應在近期內就會有結果，敬請[一同關注]()！
+我們目前正在讓這份成果貢獻至 gallery-dl 上游，，敬請[一同關注](https://github.com/mikf/gallery-dl/issues/169)！
 
 ### 如何安裝 ###
-```
-# 安裝Snap軟體
-sudo snap install _snap_name_
+([還沒有安裝 Snapd 嗎？](https://snapcraft.io/docs/core/install))
 
-# 將Snap軟體連接到選用界面
-## removable-media：用於存取位於 `/media/*` 與 `/run/media/*` 中的Git版控庫
-sudo snap connect _snap_name_:removable-media
-```
+#### 於終端機 ####
+    # 安裝 Snap 軟體 #
+    sudo snap install gallery-dl
+    
+    # 將 Snap 軟體連接自選用的權限限縮界面 #
+    ## 如果你要下載檔案至 `/media` 或 `/mnt` ##
+    sudo snap connect gallery-dl:removable-media
+    
+    # 啟動軟體 #
+    gallery-dl --help
+    snap run gallery-dl --help # 如果你有其他 gallery-dl 的安裝的話
+
+#### 於桌面環境 ####
+[於 Snap 軟體商店安裝軟體](https://snapcraft.io/gallery-dl)
 
 ### 相關連結 ###
 * 打包食譜來源碼  
-  <https://github.com/_repo__owner_id__/_repo__id__>
+  <https://github.com/Lin-Buo-Ren/gallery-dl-snap>
 * 上游專案  
-  <https://example.com/upstream-project-url>
+  <https://github.com/mikf/gallery-dl>
 
 ### 支援 ###
 請參閱本專案的議題追蹤系統  
-<https://github.com/_repo__owner_id__/_repo__id__/issues>
+<https://github.com/Lin-Buo-Ren/gallery-dl-snap/issues>
 
 或是到 Snapcraft 論壇的 snap 主題類別中建檔新主題  
 <https://forum.snapcraft.io>
