@@ -1,4 +1,4 @@
-## Interface auto-connect request for the gallery-dl snap
+## Interface auto-connection request for the gallery-dl snap
 
 Dear @reviewers, I would like to request the following interface auto-connection for <https://snapcraft.io/gallery-dl> according to the [process for aliases, auto-connections and tracks](https://forum.snapcraft.io/t/process-for-aliases-auto-connections-and-tracks/455).
 
