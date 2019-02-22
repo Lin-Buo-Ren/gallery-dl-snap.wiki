@@ -1,5 +1,7 @@
 I would like to announce a call of testing for the `gallery-dl` snap.  gallery-dl is a command-line program to download image-galleries and -collections from several image hosting sites.
 
+![download-pixiv|689x358](upload://4QgY3WMTnBCp7AVW24CwMqH0WsE.png)
+
 ## How to Install
 ([Don't have snapd installed?](https://snapcraft.io/docs/core/install))
 
