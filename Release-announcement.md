@@ -59,7 +59,7 @@ gallery-dl是一個由 Mike Fährmann 等人所開發的一個可自數個圖片
 
 打包 gallery-dl 的主要動機是我要用到這個軟體，但是它目前並沒有在 Debian 軟體庫中提供，而自 PyPI 安裝有可能會弄髒我的系統的 Python 環境。這個 Snap 軟體包支援大多數（如果不是全部的話）gallery-dl的功能包含但不限於 Pixiv Ugoira 動圖的 WebM 自動轉換以及相容網站的 OAuth 身份驗證。
 
-我們目前正在讓這份成果貢獻至 gallery-dl 上游，，敬請[一同關注](https://github.com/mikf/gallery-dl/issues/169)！
+我們目前正在讓這份成果貢獻至 gallery-dl 上游，敬請[一同關注](https://github.com/mikf/gallery-dl/issues/169)！
 
 ### 如何安裝 ###
 ([還沒有安裝 Snapd 嗎？](https://snapcraft.io/docs/core/install))
